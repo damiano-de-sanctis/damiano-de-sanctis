@@ -1,6 +1,6 @@
 # 🧠🤖 Applied Mathematics & Artificial Intelligence
 
-**📚 Applied Mathematics Student | Machine Learning | AI**
+**📚 Mathematician specializing in artificial intelligence**
 
 ## 👤 About me
 
