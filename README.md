@@ -4,7 +4,7 @@
 
 ## 👤 About me
 
-I am a student of Applied Mathematics with an interest in artificial intelligence, mathematical modeling, and machine learning. I am particularly interested in understanding the mathematical principles underlying intelligent systems and their applications.
+I am a student of Applied Mathematics with an interest in artificial intelligence, mathematical modeling, and machine learning. I am particularly interested in understanding the mathematical principles underlying intelligent systems and their applications to natural sciences.
 
 ## 🧠 Areas of Interest
 
