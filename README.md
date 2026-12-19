@@ -31,4 +31,6 @@ I am a student of Applied Mathematics with an interest in artificial intelligenc
 ## Selected Projects
 
 This section presents selected projects related to mathematics, programming, and computational applications.
-- UPDATING -
+[Low-Rank Reconstruction of a geographic terrain
+using iterative Principal Component extraction and
+truncated SVD](https://github.com/damiano-de-sanctis/Projects/blob/main/NumericalAnalysis_Project.pdf)
